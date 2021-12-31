@@ -13,6 +13,9 @@ The aim of this plugin is to use my LoupeDecl Live to control MSFS
 * Display : A dynamic folder with all lights toggles
 * Action : Enable / Disable light
 ## Nav
+### WP
+* Display : Display new POI id, distance, ETA and heading
+* Action : None
 ### Heading
 * Display : Display current and AP heading
 * Action : Set AP heading to the current value
