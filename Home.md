@@ -19,7 +19,34 @@
 ### VS
 * Display : Display current and AP vertical speed
 * Action : Set AP vertical speed to the current value
-## Misc controls
+### Aileron trim
+* Display : Display current aileron trim
+* Action : Set to zero
+* Encoder : Change trim value
+### Elevator trim
+* Display : Display current elevator trim
+* Action : Set to zero
+* Encoder : Change trim value
+### Flap
+* Display : Display current flap
+* Action : Set to zero
+* Encoder : Change flap value
+### Mixture
+* Display : Display current mixture percent
+* Action : Set to zero
+* Encoder : Change mixture value
+### Rudder trim
+* Display : Display current rudder trim
+* Action : Set to zero
+* Encoder : Change trim value
+### Spoiler
+* Display : Display current spoiler (0-> 10) or auto (on the left)
+* Action : Set to zero
+* Encoder : Change spoiler value
+### Throttle
+* Display : Display current throtte (-100-> 100). If no reverse min value is 0
+* Action : Set to zero or full reverse
+* Encoder : Change throttle value
 ### Parking brake
 * Display : Display current brake states
 * Action : Enable / Disable brakes
