@@ -1,4 +1,11 @@
 # Plugin Content
+## Folder
+### AP
+* Display : A dynamic folder with all AP toggles and encoders (alt, nav, heading, speed, vs)
+* Action : Enable / Disable item for the inputs, for the encoder set current value to the AP
+### Lights
+* Display : A dynamic folder with all lights toggles
+* Action : Enable / Disable light
 ## Nav
 ### Heading
 * Display : Display current and AP heading
