@@ -1,8 +1,8 @@
 # Plugin Content
 ## Nav
 ### Heading
-Display : Display current and AP heading
-Action : Set AP heading to the current value
+*Display : Display current and AP heading
+*Action : Set AP heading to the current value
 ### Altitude
 Display : Display current and AP altitude
 Action : Set AP altitudeto the current value
