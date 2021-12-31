@@ -1,7 +1,9 @@
 # Introduction
 The aim of this plugin is to use my LoupeDecl Live to control MSFS
 # Screenshots
-![](https://postimg.cc/YGmqptgq][img]https://i.postimg.cc/YGmqptgq/IMG-20211231-114130.jpg)
+![](https://i.postimg.cc/cHFKBHLY/IMG-20211231-114130.jpg)
+![](https://i.postimg.cc/vTjcCN9Z/IMG-20211231-114138.jpg)
+![](https://i.postimg.cc/QCVF43Fz/IMG-20211231-114146.jpg)
 # Plugin Content
 ## Folder
 ### AP
