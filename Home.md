@@ -4,38 +4,37 @@
 * Display : Display current and AP heading
 * Action : Set AP heading to the current value
 ### Altitude
-Display : Display current and AP altitude
-Action : Set AP altitudeto the current value
+* Display : Display current and AP altitude
+* Action : Set AP altitudeto the current value
 ### Speed
-Display : Display current and AP speed
-Action : Set AP speed to the current value
+* Display : Display current and AP speed
+* Action : Set AP speed to the current value
 ### VS
-Display : Display current and AP vertical speed
-Action : Set AP vertical speed to the current value
+* Display : Display current and AP vertical speed
+* Action : Set AP vertical speed to the current value
 ## Misc controls
 ### Parking brake
-Display : Display current brake states
-Action : Enable / Disable brakes
+* Display : Display current brake states
+* Action : Enable / Disable brakes
 ### Gear
-Display : Display current 3 gears states : | for down, - for up, / for transition
-Action : Gear up / down
+* Display : Display current 3 gears states : | for down, - for up, / for transition
+* Action : Gear up / down
 ### Pitot
-Display : Display current pitot state
-Action : Enable / Disable pitot
+* Display : Display current pitot state
+* Action : Enable / Disable pitot
 ### RPM/N1
-Display : Display current RPM or N1 for each engine
-Action : None
-
-
-
+* Display : Display current RPM or N1 for each engine
+* Action : None
 ## Debug controls
 ### FPS
-Display : current ingame fps
-Action : none
+* Display : current ingame fps
+* Action : none
 ### Connection
-Display : The current connection state with FSUIPC
-Action : none
-
+* Display : The current connection state with FSUIPC and three dots for hearbeat
+* Action : none
+### Debug
+* Display : Use internally to debug during dev
+* Action : none
 # CANTDO
 ## Use SimConnect
 Waiting for a 64 Bits Loupedeck app.
