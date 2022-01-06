@@ -60,7 +60,7 @@ The aim of this plugin is to use my LoupeDecl Live to control MSFS
 * Display : Display current brake states
 * Action : Enable / Disable brakes
 ### Gear
-* Display : Display current 3 gears states : | for down, - for up, / for transition
+* Display : Display current 3 gears states : | for down, - for up, / for transition, blue for fix
 * Action : Gear up / down
 ### Pitot
 * Display : Display current pitot state
