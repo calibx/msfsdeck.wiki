@@ -52,6 +52,10 @@ The aim of this plugin is to use my LoupeDecl Live to control MSFS
 * Display : Display current spoiler (0-> 10) or auto (on the left)
 * Action : Set to zero
 * Encoder : Change spoiler value
+### Propeller
+* Display : Display current propeller (-100 -> 100)
+* Action : Set to zero
+* Encoder : Change propeller value
 ### Throttle
 * Display : Display current throtte (-100-> 100). If no reverse min value is 0
 * Action : Set to zero or full reverse
@@ -67,6 +71,9 @@ The aim of this plugin is to use my LoupeDecl Live to control MSFS
 * Action : Enable / Disable pitot
 ### RPM/N1
 * Display : Display current RPM or N1 for each engine
+* Action : None
+### Fuel
+* Display : Display current fuel percent left, current gph and time left
 * Action : None
 ## Debug controls
 ### FPS
