@@ -85,7 +85,7 @@ The aim of this plugin is to use my LoupeDecl Live to control MSFS
 ### Debug
 * Display : Use internally to debug during dev
 * Action : none
-# CANTDO
+# CAN'T DO
 ## Use SimConnect
 Waiting for a 64 Bits Loupedeck app.
 ## Pause
