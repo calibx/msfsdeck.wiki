@@ -73,7 +73,7 @@ The aim of this plugin is to use my LoupeDecl Live to control MSFS
 * Display : Display current RPM or N1 for each engine
 * Action : None
 ### Fuel
-* Display : Display current fuel percent left, current gph and time left
+* Display : Display current fuel percent left, current pph and time left
 * Action : None
 ## Debug controls
 ### FPS
