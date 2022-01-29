@@ -86,10 +86,8 @@ The aim of this plugin is to use my LoupeDecl Live to control MSFS
 * Display : Use internally to debug during dev
 * Action : none
 # CAN'T DO
-## Use SimConnect
+## Use SimConnect / HVARS
 Waiting for a 64 Bits Loupedeck app.
-## Pause
-No offset
 ## Refuel
 No offset
 ## Fuel transfert pump
