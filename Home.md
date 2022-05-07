@@ -1,5 +1,5 @@
 # Introduction
-The aim of this plugin is to use my LoupeDecl Live to control MSFS
+The aim of this plugin is to use my LoupeDeck to control MSFS
 # Screenshots
 ![](https://i.postimg.cc/cHFKBHLY/IMG-20211231-114130.jpg)
 ![](https://i.postimg.cc/vTjcCN9Z/IMG-20211231-114138.jpg)
